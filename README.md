@@ -1,17 +1,22 @@
-[![MasterHead](https://ekapak.com/wpz/wp-content/uploads/2019/10/Blockchain-Bitcoin-Cryptocurrency-Exchange-Virtual.jpg)
-<h1 align="center">Hi 👋, I'm Rapidox</h1>
-<h3 align="center">GAME-Fİ - AİRDROP - NODE</h3>
+# Hi 👋, I'm Rapidox
 
-- 🌱 I’m currently learning **Node**
+**Building trading bots and crypto tools**
 
-- 📫 How to reach me **ramazan.cetinnkaya@gmail.com**
+## 🚀 Featured projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/rapidox_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="rapidox_eth" height="30" width="40" /></a>
-</p>
+| Project | What it does |
+|---|---|
+| [OmniHedge-Terminal](https://github.com/CryptoRapidox/OmniHedge-Terminal) | Delta-neutral funding rate arbitrage and PnL terminal |
+| [arc-payment-link](https://github.com/CryptoRapidox/arc-payment-link) | USDC payment links on Arc |
+| [Standx-50maker](https://github.com/CryptoRapidox/Standx-50maker) | StandX maker bot project |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://offeescript.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/coffeescript/coffeescript-original-wordmark.svg" alt="coffeescript" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://openresty.org/" target="_blank" rel="noreferrer"> <img src="https://openresty.org/images/logo.png" alt="openresty" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://www.wxwidgets.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/WxWidgets.svg" alt="wx_widgets" width="40" height="40"/> </a> </p>
+## 🛠️ Tools
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
+## 📫 Contact
+
+[X / Twitter](https://twitter.com/rapidox_)
