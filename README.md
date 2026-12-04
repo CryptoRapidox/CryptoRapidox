@@ -22,7 +22,7 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CryptoRapidox&theme=github_dark" width="32%" alt="Repos per language" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CryptoRapidox&theme=github_dark&utcOffset=3" width="32%" alt="Productive time" />
 
-<img src="https://streak-stats.demolab.com?user=CryptoRapidox&theme=github-dark-blue&hide_border=true" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=CryptoRapidox&theme=github-dark-blue&hide_border=true&disable_animations=true" alt="Streak" />
 
 </div>
 
