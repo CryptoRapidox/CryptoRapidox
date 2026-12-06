@@ -10,12 +10,12 @@
 ## 👋 About me
 
 ```yaml
-name:       Rapidox
-focus:      [trading bots, funding-rate arbitrage, web3 tools]
-stack:      [Python, TypeScript, Node.js]
-currently:  building automated trading systems
-background: testnets, nodes & airdrops
-open_to:    collaborations
+name: Rapidox
+focus: [trading bots, arbitrage, web3]
+stack: [Python, TypeScript, Node.js]
+now: building trading systems
+background: testnets, nodes, airdrops
+open_to: collaborations
 ```
 
 ## 🚀 Featured projects
