@@ -288,7 +288,7 @@ def languages(user):
 
     body = [
         '  <text x="28" y="46" class="s" font-size="18" font-weight="700" fill="#e6edf3">Most used languages</text>',
-        '  <text x="462" y="46" class="s" font-size="12" fill="#8b949e" text-anchor="end">by code size · excl. markup</text>',
+        '  <text x="462" y="46" class="s" font-size="12" fill="#8b949e" text-anchor="end">public repos · excl. markup</text>',
         '  <clipPath id="bar"><rect x="28" y="66" width="434" height="12" rx="6"/></clipPath>',
         '  <rect x="28" y="66" width="434" height="12" rx="6" fill="#21262d"/>',
         '  <g clip-path="url(#bar)"><g class="grow">',
@@ -332,7 +332,7 @@ def activity(user, days):
         '  <defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb950" stop-opacity="0.35"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></linearGradient>'
         '<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#58a6ff"/></linearGradient></defs>',
         '  <text x="28" y="46" class="s" font-size="18" font-weight="700" fill="#e6edf3">Contribution activity</text>',
-        '  <text x="462" y="46" class="s" font-size="12" fill="#8b949e" text-anchor="end">last 52 weeks</text>',
+        '  <text x="462" y="46" class="s" font-size="12" fill="#8b949e" text-anchor="end">weekly · last 12 months</text>',
         f'  <text x="28" y="94" class="s" font-size="36" font-weight="800" fill="url(#ac)">{fmt(total)}</text>',
         '  <text x="28" y="116" class="s" font-size="13" fill="#8b949e">contributions in the last year</text>',
     ]

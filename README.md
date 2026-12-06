@@ -9,21 +9,21 @@
 </p>
 
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="About me: trading bots, funding-rate arbitrage and web3 tools. Stack: Python, TypeScript, Node.js." />
+  <img src="assets/terminal.svg" width="100%" alt="About me: trading bots, funding-rate arbitrage and web3 tools. Stack: Python, JavaScript, Node.js, Solidity." />
 </p>
 
-## 🚀 Featured projects
+## 🚀 Featured project
 
 <p align="center">
-  <a href="https://github.com/CryptoRapidox/OmniHedge-Terminal"><img src="assets/cards/omnihedge.svg" width="32%" alt="OmniHedge Terminal" /></a>
-  <a href="https://github.com/CryptoRapidox/arc-payment-link"><img src="assets/cards/arc-payment-link.svg" width="32%" alt="Arc Payment Link" /></a>
-  <a href="https://github.com/CryptoRapidox/Standx-50maker"><img src="assets/cards/standx-maker.svg" width="32%" alt="StandX 50 Maker" /></a>
+  <a href="https://github.com/CryptoRapidox/OmniHedge-Terminal"><img src="assets/cards/omnihedge-wide.svg" width="100%" alt="OmniHedge Terminal - multi-exchange funding rate arbitrage and PnL engine" /></a>
 </p>
+
+<p align="center"><sub>More trading bots are in development and will be published here.</sub></p>
 
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,nextjs,linux,bash,git,github,vscode&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=py,js,nodejs,solidity,bash,linux,git,github,vscode&perline=9" alt="Tech stack" />
 </p>
 
 ## 📊 GitHub overview

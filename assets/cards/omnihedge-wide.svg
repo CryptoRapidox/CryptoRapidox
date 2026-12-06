@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="OmniHedge Terminal - multi-exchange funding rate arbitrage and PnL engine built with Python and Streamlit">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#a371f7"/></linearGradient>
+    <clipPath id="cl"><rect width="1000" height="240" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .s{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif}
+    .m{font-family:Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+    .pulse{animation:pulse 2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#cl)">
+    <rect width="1000" height="240" fill="url(#bg)"/>
+    <rect width="1000" height="4" fill="url(#ac)"/>
+    <circle cx="930" cy="40" r="150" fill="#58a6ff" opacity="0.05"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="239" rx="16" fill="none" stroke="#30363d"/>
+
+  <rect x="36" y="36" width="52" height="52" rx="13" fill="url(#ac)"/>
+  <path d="M48 74 L57 62 L64 68 L76 52" fill="none" stroke="#0d1117" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="106" y="62" class="s" font-size="30" font-weight="700" fill="#e6edf3">OmniHedge Terminal</text>
+  <text x="107" y="88" class="s" font-size="16" fill="#8b949e">Multi-exchange funding rate arbitrage &amp; PnL engine</text>
+
+  <rect x="764" y="38" width="200" height="32" rx="16" fill="#58a6ff" fill-opacity="0.1" stroke="#58a6ff"/>
+  <circle cx="786" cy="54" r="5" fill="#58a6ff" class="pulse"/>
+  <text x="876" y="59" class="m" font-size="13" fill="#58a6ff" text-anchor="middle">PACIFICA HACKATHON</text>
+
+  <line x1="36" y1="116" x2="964" y2="116" stroke="#21262d"/>
+
+  <circle cx="42" cy="146" r="5" fill="#3fb950"/>
+  <text x="56" y="151" class="s" font-size="16" font-weight="700" fill="#e6edf3">Delta-neutral</text>
+  <text x="56" y="173" class="s" font-size="14" fill="#8b949e">Funding rate arbitrage on perp DEXs</text>
+
+  <circle cx="358" cy="146" r="5" fill="#a371f7"/>
+  <text x="372" y="151" class="s" font-size="16" font-weight="700" fill="#e6edf3">Dual-leg risk control</text>
+  <text x="372" y="173" class="s" font-size="14" fill="#8b949e">Separate TP / SL for long &amp; short legs</text>
+
+  <circle cx="674" cy="146" r="5" fill="#f778ba"/>
+  <text x="688" y="151" class="s" font-size="16" font-weight="700" fill="#e6edf3">Live PnL tracking</text>
+  <text x="688" y="173" class="s" font-size="14" fill="#8b949e">Real-time prices via Binance API</text>
+
+  <circle cx="42" cy="207" r="6" fill="#3572A5"/>
+  <text x="56" y="212" class="s" font-size="14" fill="#c9d1d9">Python</text>
+  <text x="112" y="212" class="s" font-size="14" fill="#6e7681">·  Streamlit  ·  Pandas</text>
+  <text x="964" y="212" class="s" font-size="14" font-weight="600" fill="#58a6ff" text-anchor="end">View repository →</text>
+</svg>
